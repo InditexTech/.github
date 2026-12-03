@@ -15,6 +15,7 @@ jobs:
   signoff-check:
     runs-on: ubuntu-latest
     name: Check Signed-Off-By
+    timeout-minutes: 10
 
     steps:
       - name: Determine bot bypass
@@ -48,11 +49,12 @@ jobs:
         with:
           token: ${{ steps.generate-token.outputs.token }}
           repository: InditexTech/cla-checker
+          ref: 3a8e73dfff5602944fe4887f05352f72891bbc50
           persist-credentials: false
 
       - name: Install dependencies
         if: steps.bot-check.outputs.bypass != 'true'
-        run: npm install --no-save --registry=https://registry.npmjs.org/ js-yaml@4.1.0 handlebars@4.7.8
+        run: npm ci --ignore-scripts --registry=https://registry.npmjs.org/
 
       - name: Collect PR Data
         id: collect-data
