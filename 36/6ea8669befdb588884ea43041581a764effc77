@@ -1,0 +1,21 @@
+.github/workflows/signoff-check.yml
+  s_a3ad33a41bda63::t_023ec6a4ce256f 18,52,57
+README.md
+  s_a3ad33a41bda63::t_1209b1843fa527 4-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "366ea8669befdb588884ea43041581a764effc77",
+  "prompts": {},
+  "sessions": {
+    "s_a3ad33a41bda63": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "bb27622a-3712-48c2-a4a0-a75557cf3f28",
+        "model": "claude-sonnet-5.5"
+      },
+      "human_author": "amagan <andreamr@ext.zara.com>"
+    }
+  }
+}
